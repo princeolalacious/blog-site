@@ -1,11 +1,14 @@
-import Image from "next/image";
-
-export default function Home() {
+const page = () => {
   return (
-    <main>
-      <div>
-        <h1>Prince us Learning Net</h1>
-      </div>
-    </main>
+    <section>
+      <h1 className="text-center">
+        The Hub For Every Dev <br /> Event You Can't Miss
+      </h1>
+      <p className="text-center mt-5">
+        Hackathons, Meetups and Conferences, All in one Place{" "}
+      </p>
+    </section>
   );
-}
+};
+
+export default page;
